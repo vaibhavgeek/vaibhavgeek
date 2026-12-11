@@ -1,19 +1,15 @@
 ### Hi, I'm Vaibhav 👋
 
-Building **[Centaur.Video](https://centaur.video)**, which helps builders post social content so they can crack distribution.
+I'm a developer turned entrepreneur turned creator. Find me on my [YouTube Channel](https://www.youtube.com/channel/UCiByQin2nXFXGFYcIupD3-w) and [X Profile](https://x.com/vaibhavgeek).
 
-**Now**
-- 🏆 Winner, Best Overall at the Terac Hackathon (SF) · Finalist at the Antler VC Hackathon (SF)
-- Building Centaur Video (formerly rogerbots.com): the product plus a WhatsApp bot
+**Now**: building **[Centaur.Video](https://centaur.video)**, a video editing harness personalised to your YouTube channel.
 
 **Before**
-- **AlmondCoder**: parallel coding-agent IDE running Claude Code. 500+ installs
-- **VoiceShop**: voice AI for e-commerce. 30,000+ shopping assists
-- **1inch MCP Server**: cross-chain trading for AI agents. $4,000 winner at ETHGlobal
 - **[Kleo Network](https://kleo.network)** (Founder, 2023–25): data ownership × crypto. 120k+ installs, $40k revenue, acquired by a Series A startup
-- Draper University Astro Residency (top 20) · Antler Residency
-- Full-stack dev at GigIndia · Web3 freelance (Cairo, Solidity, ZK)
+- **VoiceShop** (2026): voice AI for e-commerce. 30,000+ shopping assists
+- **AlmondCoder** (2025): parallel coding-agent IDE running Claude Code. 500+ installs
+- **1inch MCP Server** (2025): cross-chain trading for AI agents. $4,000 winner at ETHGlobal
+- Draper University Astro Residency, top 20 (2024) · Antler Residency (2022–23)
+- Web3 freelance: Cairo, Solidity, ZK (2021–22) · Full-stack dev at GigIndia (2020–21)
 
-**Education**: NIT Surat (SVNIT), Applied Mathematics
-
-**Find me**: [YouTube](https://www.youtube.com/channel/UCiByQin2nXFXGFYcIupD3-w) · [Twitter](https://twitter.com/vaibhavgeek) · [Blog](https://vaibhavgeek.blogspot.com/)
+**Education**: NIT Surat (SVNIT), Applied Mathematics (2015–20)
